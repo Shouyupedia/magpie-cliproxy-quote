@@ -1,0 +1,36 @@
+# Dependencies and package-manager output
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# Test and coverage output
+coverage/
+.nyc_output/
+*.lcov
+.node-test/
+*.log
+
+# Local import descriptors can hold a management key. Only the example is public.
+/*.json
+!/package.json
+!/import.example.json
+*.local.json
+
+# Environment files and private keys
+.env
+.env.*
+*.pem
+*.key
+
+# Agent, editor and OS files
+.pi/
+.claude/
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

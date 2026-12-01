@@ -1,0 +1,6 @@
+{
+  "baseURL": "http://127.0.0.1:8317",
+  "version": "auto",
+  "allowInsecure": false,
+  "includeDisabled": false
+}
